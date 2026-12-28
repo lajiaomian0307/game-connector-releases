@@ -1,0 +1,12 @@
+{
+    "available":  true,
+    "versionCode":  58,
+    "versionName":  "20.3.0",
+    "minSupportedCode":  1,
+    "sha256":  "0c16c23eb7c949af7e7b3d2e1db56cfa95ed8d10a693687f5c2c99134280a2cf",
+    "sizeBytes":  136209568,
+    "releaseNotes":  "V10：支持任意网络跨网直连（局域网/VPN/公网自动切换，强制绑定设备校验）+ 手机端自动/手动在线升级；集成 V9 低延迟、零顶部遮挡、陀螺仪瞄准、线性马达震动与一游一档。",
+    "downloadUrl":  "https://github.com/lajiaomian0307/game-connector-releases/releases/download/v20.3.0/GameConnector-v20.3.0-v10.apk",
+    "publishedAt":  "2026-12-28T05:37:54Z",
+    "source":  "github-release"
+}
